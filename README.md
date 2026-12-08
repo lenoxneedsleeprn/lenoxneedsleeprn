@@ -6,7 +6,7 @@
 
 <div align="center">
   <h3>Front-End Developer</h3>
-  <img src="./banner.png" width="100%" alt="" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C9D1D9&center=true&vCenter=true&width=435&lines=Crafting+beautiful+interfaces;Responsive+on+every+screen;Pixel+perfect+by+detail" alt="Typing SVG" />
   <p>Membangun tampilan web yang menarik, responsif, dan nyaman dipakai.</p>
 </div>
 

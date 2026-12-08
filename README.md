@@ -14,6 +14,10 @@
 
 ## 🚀 About Me
 
+<table>
+<tr>
+<td width="60%" valign="top">
+
 **Lenox**, here — seorang front-end developer yang berfokus pada pembuatan tampilan yang menarik dan responsif.
 
 Saya suka mengubah desain menjadi antarmuka yang rapi, cepat, dan nyaman di semua ukuran layar, dari ponsel sampai desktop.
@@ -22,17 +26,14 @@ Saya memperhatikan detail kecil: spacing, tipografi, animasi halus, dan aksesibi
 
 Tujuan saya sederhana: menulis kode front-end yang bersih dan membangun produk yang enak dilihat sekaligus enak dipakai.
 
----
+</td>
+<td width="40%" align="center">
 
-## 🤝 Connect
+<img src="./assets/about.png" width="220" alt="" />
 
-<p align="center">
-  <a href="https://github.com/lenoxneedsleeprn"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/GANTI/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:GANTI@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
-</p>
-
----
+</td>
+</tr>
+</table>
 
 ## 💻 Tech Stack
 

@@ -1,25 +1,26 @@
+<!-- Simpan file ini sebagai README.md di repo bernama: lenoxneedsleeprn (Public) -->
 
 <img src="./assets/banner.png" width="100%" alt="" />
 
 <h1 align="center">Hi 👋, I'm Lenox</h1>
 
 <div align="center">
-  <h3>GANTI: Role kamu (mis. Web Developer)</h3>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C9D1D9&center=true&vCenter=true&width=435&lines=GANTI+tagline+1;GANTI+tagline+2" alt="Typing SVG" />
-  <p>GANTI: Satu kalimat tentang apa yang kamu bangun.</p>
+  <h3>Front-End Developer</h3>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C9D1D9&center=true&vCenter=true&width=435&lines=Crafting+beautiful+interfaces;Responsive+on+every+screen;Pixel+perfect+by+detail" alt="Typing SVG" />
+  <p>Membangun tampilan web yang menarik, responsif, dan nyaman dipakai.</p>
 </div>
 
 ---
 
 ## 🚀 About Me
 
-**Lenox**, here — GANTI: status kamu (mis. mahasiswa / self-taught / dll) yang fokus di GANTI.
+**Lenox**, here — seorang front-end developer yang berfokus pada pembuatan tampilan yang menarik dan responsif.
 
-Saya suka membangun GANTI dan terus belajar dari proyek nyata.
+Saya suka mengubah desain menjadi antarmuka yang rapi, cepat, dan nyaman di semua ukuran layar, dari ponsel sampai desktop.
 
-Sekarang lagi belajar **GANTI**, **GANTI**, dan **GANTI**.
+Saya memperhatikan detail kecil: spacing, tipografi, animasi halus, dan aksesibilitas, karena di situlah pengalaman pengguna benar-benar terasa.
 
-Tujuan saya: GANTI.
+Tujuan saya sederhana: menulis kode front-end yang bersih dan membangun produk yang enak dilihat sekaligus enak dipakai.
 
 ---
 
@@ -36,9 +37,10 @@ Tujuan saya: GANTI.
 ## 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,html,css,git,github,vscode" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,figma,git,github,vscode" alt="Tech stack" />
 </p>
 
+<!-- Daftar ikon lengkap: https://skillicons.dev (tambah/hapus kode di i=...) -->
 
 ---
 

@@ -289,7 +289,6 @@ def render(rows, others, stats, demo):
     # ---- statistik
     tiles = [
         ("Repositori", stats["repos"]),
-        ("Commit tahun terakhir", stats["commits"]),
         ("Pull request", stats["prs"]),
         ("Bintang diterima", stats["stars"]),
     ]

@@ -115,13 +115,10 @@
 <text x="363.0" y="298.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">diperbarui pada 2026-12-09</text>
 <text x="28.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Repositori</text>
 <text x="28.0" y="382.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#00f5c4;font-weight:500">3</text>
-<text x="193.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Commit tahun terakhir</text>
-<text x="193.0" y="382.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#00f5c4;font-weight:500">25</text>
+<text x="193.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Pull request</text>
+<text x="193.0" y="382.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#00f5c4;font-weight:500">0</text>
 <line x1="176" y1="338" x2="176" y2="386" stroke="#ffffff" stroke-opacity="0.2"/>
-<text x="358.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Pull request</text>
+<text x="358.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Bintang diterima</text>
 <text x="358.0" y="382.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#00f5c4;font-weight:500">0</text>
 <line x1="341" y1="338" x2="341" y2="386" stroke="#ffffff" stroke-opacity="0.2"/>
-<text x="523.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Bintang diterima</text>
-<text x="523.0" y="382.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#00f5c4;font-weight:500">0</text>
-<line x1="506" y1="338" x2="506" y2="386" stroke="#ffffff" stroke-opacity="0.2"/>
 </svg>

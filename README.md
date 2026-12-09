@@ -13,8 +13,6 @@ Saya **Lenox**, seorang **Front-End Developer** asal Indonesia yang fokus memban
 - 🚀 **Sedang mengerjakan:** **Nox Player** & **Lyric Music** — eksplorasi aplikasi web musik dan tampilan interaktif modern
 - 🎨 **Fokus utama:** memperhatikan detail kecil seperti spacing, tipografi, animasi halus, dan aksesibilitas
 - 🛠️ **Tech stack:** TypeScript, JavaScript, React, Tailwind CSS, HTML, CSS, & Figma
-- 💬 Terbuka untuk kolaborasi dan diskusi project — jangan ragu untuk menghubungi!
-
 <div align="center">
 
   ## Bahasa dan aktivitas

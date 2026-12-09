@@ -40,5 +40,5 @@ Saya **Lenox**, seorang **Front-End Developer** asal Indonesia yang fokus memban
 </div>
 
 <p align="center">
-  <img src="assets/footer.png" alt="Footer" width="100%">
+  <img src="assets/footer-birds.png" alt="Footer" width="100%">
 </p>

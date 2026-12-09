@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412" width="680" height="412" role="img" aria-label="Bahasa yang paling sering digunakan dan statistik GitHub">
+<style>.rp{transform-origin:172px 185px;animation:gp 1s ease-out backwards;transition:fill-opacity .2s}
+.rp:hover{fill-opacity:.45}
+.bf{transform-box:fill-box;transform-origin:left center;animation:gb 1s ease-out backwards;transition:transform .2s}
+@keyframes gp{from{transform:scale(0)}}
+@keyframes gb{from{transform:scaleX(0)}}
+.row{transition:opacity .2s}
+.row .hit{fill-opacity:0;transition:fill-opacity .2s}
+.row:hover .hit{fill-opacity:.07}
+.row:hover .bf{transform:scaleY(2.2)}
+.rows:hover .row{opacity:.45}
+.rows .row:hover{opacity:1}
+.tip{opacity:0;pointer-events:none;transition:opacity .15s}
+.pt:hover .tip{opacity:1}
+.dot{transition:r .15s}
+.pt:hover .dot{r:5.5}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+<rect width="680" height="412" rx="8" fill="#030305"/>
+<defs><clipPath id="cl"><rect x="363" y="56" width="289" height="8" rx="4"/></clipPath></defs>
+<rect x="10" y="10" width="325" height="300" rx="6" fill="#0b0b0f" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="345" y="10" width="325" height="300" rx="6" fill="#0b0b0f" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="10" y="322" width="660" height="80" rx="6" fill="#0b0b0f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="28.0" y="38.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#00f5c4;font-weight:500">Radar bahasa</text>
+<polygon points="172.0,165.0 192.0,185.0 172.0,205.0 152.0,185.0" fill="none" stroke="#ffffff" stroke-opacity="0.2"/>
+<polygon points="172.0,145.0 212.0,185.0 172.0,225.0 132.0,185.0" fill="none" stroke="#ffffff" stroke-opacity="0.2"/>
+<polygon points="172.0,125.0 232.0,185.0 172.0,245.0 112.0,185.0" fill="none" stroke="#ffffff" stroke-opacity="0.2"/>
+<polygon points="172.0,105.0 252.0,185.0 172.0,265.0 92.0,185.0" fill="none" stroke="#ffffff" stroke-opacity="0.2"/>
+<line x1="172" y1="185" x2="172.0" y2="105.0" stroke="#ffffff" stroke-opacity="0.2"/>
+<line x1="172" y1="185" x2="252.0" y2="185.0" stroke="#ffffff" stroke-opacity="0.2"/>
+<line x1="172" y1="185" x2="172.0" y2="265.0" stroke="#ffffff" stroke-opacity="0.2"/>
+<line x1="172" y1="185" x2="92.0" y2="185.0" stroke="#ffffff" stroke-opacity="0.2"/>
+<polygon class="rp" points="172.0,105.0 197.5,185.0 172.0,209.5 160.2,185.0" fill="#00f5c4" fill-opacity="0.25" stroke="#00f5c4" stroke-width="2"/>
+<text x="172.0" y="97.0" text-anchor="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">TypeScript</text>
+<text x="262.0" y="189.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">JavaScript</text>
+<text x="172.0" y="281.0" text-anchor="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">CSS</text>
+<text x="82.0" y="189.0" text-anchor="end" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">HTML</text>
+<g class="pt">
+<circle cx="172.0" cy="105.0" r="14" fill="#ffffff" fill-opacity="0"/>
+<circle class="dot" cx="172.0" cy="105.0" r="3.5" fill="#00f5c4"/>
+<g class="tip"><rect x="182.0" y="94.0" width="120" height="22" rx="4" fill="#030305" stroke="#00f5c4"/>
+<text x="242.0" y="109.0" text-anchor="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">TypeScript · 82%</text></g></g>
+<g class="pt">
+<circle cx="197.5" cy="185.0" r="14" fill="#ffffff" fill-opacity="0"/>
+<circle class="dot" cx="197.5" cy="185.0" r="3.5" fill="#00f5c4"/>
+<g class="tip"><rect x="134.0" y="151.0" width="127" height="22" rx="4" fill="#030305" stroke="#00f5c4"/>
+<text x="197.5" y="166.0" text-anchor="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">JavaScript · 8.3%</text></g></g>
+<g class="pt">
+<circle cx="172.0" cy="209.5" r="14" fill="#ffffff" fill-opacity="0"/>
+<circle class="dot" cx="172.0" cy="209.5" r="3.5" fill="#00f5c4"/>
+<g class="tip"><rect x="131.0" y="175.5" width="82" height="22" rx="4" fill="#030305" stroke="#00f5c4"/>
+<text x="172.0" y="190.5" text-anchor="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">CSS · 7.7%</text></g></g>
+<g class="pt">
+<circle cx="160.2" cy="185.0" r="14" fill="#ffffff" fill-opacity="0"/>
+<circle class="dot" cx="160.2" cy="185.0" r="3.5" fill="#00f5c4"/>
+<g class="tip"><rect x="116.2" y="151.0" width="88" height="22" rx="4" fill="#030305" stroke="#00f5c4"/>
+<text x="160.2" y="166.0" text-anchor="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">HTML · 1.8%</text></g></g>
+<text x="28.0" y="296.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Proporsi kode per bahasa, skala akar kuadrat</text>
+<text x="363.0" y="38.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#00f5c4;font-weight:500">Bahasa utama</text>
+<g clip-path="url(#cl)">
+<rect x="363.0" y="56" width="237.4" height="8" fill="#a259ff"/>
+<rect x="600.4" y="56" width="24.1" height="8" fill="#e6ff2e"/>
+<rect x="624.5" y="56" width="22.3" height="8" fill="#ff5dc8"/>
+<rect x="646.8" y="56" width="5.2" height="8" fill="#ff4d2e"/>
+<rect x="652.0" y="56" width="0.0" height="8" fill="#ffffff"/>
+</g><g class="rows">
+<g class="row">
+<rect class="hit" x="353" y="80.0" width="309" height="40.0" rx="4" fill="#ffffff"/>
+<circle cx="369" cy="94.0" r="5" fill="#a259ff"/>
+<text x="382.0" y="98.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#ffffff;font-weight:500">TypeScript</text>
+<text x="652.0" y="98.0" text-anchor="end" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#00f5c4;font-weight:400">82%</text>
+<rect x="363" y="108.0" width="289" height="4" rx="2" fill="#1f1f26"/>
+<rect class="bf" style="animation-delay:0.00s" x="363" y="108.0" width="289.0" height="4" rx="2" fill="#a259ff"/>
+</g>
+<g class="row">
+<rect class="hit" x="353" y="122.0" width="309" height="40.0" rx="4" fill="#ffffff"/>
+<circle cx="369" cy="136.0" r="5" fill="#e6ff2e"/>
+<text x="382.0" y="140.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#ffffff;font-weight:400">JavaScript</text>
+<text x="652.0" y="140.0" text-anchor="end" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#00f5c4;font-weight:400">8.3%</text>
+<rect x="363" y="150.0" width="289" height="4" rx="2" fill="#1f1f26"/>
+<rect class="bf" style="animation-delay:0.12s" x="363" y="150.0" width="29.3" height="4" rx="2" fill="#e6ff2e"/>
+</g>
+<g class="row">
+<rect class="hit" x="353" y="164.0" width="309" height="40.0" rx="4" fill="#ffffff"/>
+<circle cx="369" cy="178.0" r="5" fill="#ff5dc8"/>
+<text x="382.0" y="182.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#ffffff;font-weight:400">CSS</text>
+<text x="652.0" y="182.0" text-anchor="end" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#00f5c4;font-weight:400">7.7%</text>
+<rect x="363" y="192.0" width="289" height="4" rx="2" fill="#1f1f26"/>
+<rect class="bf" style="animation-delay:0.24s" x="363" y="192.0" width="27.2" height="4" rx="2" fill="#ff5dc8"/>
+</g>
+<g class="row">
+<rect class="hit" x="353" y="206.0" width="309" height="40.0" rx="4" fill="#ffffff"/>
+<circle cx="369" cy="220.0" r="5" fill="#ff4d2e"/>
+<text x="382.0" y="224.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#ffffff;font-weight:400">HTML</text>
+<text x="652.0" y="224.0" text-anchor="end" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#00f5c4;font-weight:400">1.8%</text>
+<rect x="363" y="234.0" width="289" height="4" rx="2" fill="#1f1f26"/>
+<rect class="bf" style="animation-delay:0.36s" x="363" y="234.0" width="6.3" height="4" rx="2" fill="#ff4d2e"/>
+</g>
+</g>
+<text x="363.0" y="298.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">diperbarui pada 2026-12-09</text>
+<text x="28.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Repositori</text>
+<text x="28.0" y="382.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#00f5c4;font-weight:500">3</text>
+<text x="193.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Commit tahun terakhir</text>
+<text x="193.0" y="382.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#00f5c4;font-weight:500">24</text>
+<line x1="176" y1="338" x2="176" y2="386" stroke="#ffffff" stroke-opacity="0.2"/>
+<text x="358.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Pull request</text>
+<text x="358.0" y="382.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#00f5c4;font-weight:500">0</text>
+<line x1="341" y1="338" x2="341" y2="386" stroke="#ffffff" stroke-opacity="0.2"/>
+<text x="523.0" y="350.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#ffffff;font-weight:400">Bintang diterima</text>
+<text x="523.0" y="382.0" text-anchor="start" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#00f5c4;font-weight:500">0</text>
+<line x1="506" y1="338" x2="506" y2="386" stroke="#ffffff" stroke-opacity="0.2"/>
+</svg>

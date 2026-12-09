@@ -1,64 +1,44 @@
-<!-- Simpan file ini sebagai README.md di repo bernama: lenoxneedsleeprn (Public) -->
-
-<img src="./assets/banner.png" width="100%" alt="" />
-
-<h1 align="center">Hi 👋, I'm Lenox</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="Dev Lenox - Front-End Developer, Web UI, React" width="100%">
+</p>
 
 <div align="center">
-  <h3>Front-End Developer</h3>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C9D1D9&center=true&vCenter=true&width=435&lines=Crafting+beautiful+interfaces;Responsive+on+every+screen;Pixel+perfect+by+detail" alt="Typing SVG" />
-  <p>Membangun tampilan web yang menarik, responsif, dan nyaman dipakai.</p>
+
+  ## Tentang Saya
+
 </div>
 
----
+Saya **Lenox**, seorang **Front-End Developer** asal Indonesia yang fokus membangun antarmuka web yang menarik, responsif, dan nyaman digunakan di berbagai ukuran layar.
 
-## 🚀 About Me
+- 🚀 **Sedang mengerjakan:** **Nox Player** & **Lyric Music** — eksplorasi aplikasi web musik dan tampilan interaktif modern
+- 🎨 **Fokus utama:** memperhatikan detail kecil seperti spacing, tipografi, animasi halus, dan aksesibilitas
+- 🛠️ **Tech stack:** TypeScript, JavaScript, React, Tailwind CSS, HTML, CSS, & Figma
+- 💬 Terbuka untuk kolaborasi dan diskusi project — jangan ragu untuk menghubungi!
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<div align="center">
 
-**Lenox**, here — seorang front-end developer yang berfokus pada pembuatan tampilan yang menarik dan responsif.
+  ## Bahasa dan aktivitas
 
-Saya suka mengubah desain menjadi antarmuka yang rapi, cepat, dan nyaman di semua ukuran layar, dari ponsel sampai desktop.
-
-Saya memperhatikan detail kecil: spacing, tipografi, animasi halus, dan aksesibilitas, karena di situlah pengalaman pengguna benar-benar terasa.
-
-Tujuan saya sederhana: menulis kode front-end yang bersih dan membangun produk yang enak dilihat sekaligus enak dipakai.
-
-</td>
-<td width="40%" align="center">
-
-<img src="./assets/about.png" width="220" alt="" />
-
-</td>
-</tr>
-</table>
-
-## 💻 Tech Stack
+</div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,figma,git,github,vscode" alt="Tech stack" />
+  <a href="https://raw.githubusercontent.com/lenoxneedsleeprn/lenoxneedsleeprn/main/assets/radar.svg">
+    <img src="assets/radar.svg" alt="Radar bahasa pemrograman dan statistik GitHub Lenox" width="100%">
+  </a>
 </p>
 
-<!-- Daftar ikon lengkap: https://skillicons.dev (tambah/hapus kode di i=...) -->
+<div align="center">
 
----
+  ## Kontak
 
-## 📊 GitHub Stats
+  [![Instagram](https://img.shields.io/badge/Instagram-008b8b?style=for-the-badge&logo=Instagram&logoColor=FFFFFF)](https://www.instagram.com/USERNAME_IG/)
+  [![Gmail](https://img.shields.io/badge/Gmail-008b8b?style=for-the-badge&logo=Gmail&logoColor=FFFFFF)](mailto:emailkamu@gmail.com)
+  [![LinkedIn](https://img.shields.io/badge/Linkedin-008b8b?style=for-the-badge&logo=LinkedIn&logoColor=FFFFFF)](https://www.linkedin.com/in/USERNAME_LINKEDIN/)
+  [![WhatsApp](https://img.shields.io/badge/WhatsApp-008b8b?style=for-the-badge&logo=WhatsApp&logoColor=FFFFFF)](https://wa.me/628XXXXXXXXXX)
+  [![Discord](https://img.shields.io/badge/Discord-008b8b?style=for-the-badge&logo=Discord&logoColor=FFFFFF)](https://discord.com/users/DISCORD_ID)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=lenoxneedsleeprn&theme=dark&hide_border=true&background=0D1117" alt="GitHub streak" />
-</p>
-
----
-
-## 📈 Activity Graph
+</div>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lenoxneedsleeprn/lenoxneedsleeprn/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lenoxneedsleeprn/lenoxneedsleeprn/output/github-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/lenoxneedsleeprn/lenoxneedsleeprn/output/github-snake.svg" />
-</picture>
+  <img src="assets/footer.png" alt="Footer" width="100%">
 </p>

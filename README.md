@@ -31,7 +31,7 @@ Saya **Lenox**, seorang **Front-End Developer** asal Indonesia yang fokus memban
 
   ## Kontak
 
-  [![Instagram](https://img.shields.io/badge/Instagram-008b8b?style=for-the-badge&logo=Instagram&logoColor=FFFFFF)](https://www.instagram.com/USERNAME_IG/)
+  [![Instagram](https://img.shields.io/badge/Instagram-008b8b?style=for-the-badge&logo=Instagram&logoColor=FFFFFF)](https://www.instagram.com/hfznextdoor_IG/)
   [![Gmail](https://img.shields.io/badge/Gmail-008b8b?style=for-the-badge&logo=Gmail&logoColor=FFFFFF)](mailto:emailkamu@gmail.com)
   [![LinkedIn](https://img.shields.io/badge/Linkedin-008b8b?style=for-the-badge&logo=LinkedIn&logoColor=FFFFFF)](https://www.linkedin.com/in/USERNAME_LINKEDIN/)
   [![WhatsApp](https://img.shields.io/badge/WhatsApp-008b8b?style=for-the-badge&logo=WhatsApp&logoColor=FFFFFF)](https://wa.me/628XXXXXXXXXX)

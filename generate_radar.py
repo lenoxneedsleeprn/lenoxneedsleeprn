@@ -152,17 +152,17 @@ def fetch():
 def build_rows(langs):
     if not langs:
         sys.exit("Tidak ada bahasa pemrograman yang ditemukan di repositori publik.")
-    total = sum(langs.values())
     top = sorted(langs.items(), key=lambda kv: kv[1], reverse=True)[:max(3, min(TOP_N, 7))]
+    equal_bar = 100.0 / len(top)
     rows = []
-    for i, (name, size) in enumerate(top):
+    for i, (name, _) in enumerate(top):
         rows.append({
             "name": name,
-            "share": size / total * 100,
+            "share": 50.0,
+            "bar_share": equal_bar,
             "color": NEON.get(name, FALLBACK[i % len(FALLBACK)]),
         })
-    others = max(0.0, 100 - sum(r["share"] for r in rows))
-    return rows, others
+    return rows, 0.0
 
 
 def pct(p):
@@ -206,7 +206,6 @@ CSS = """.rp{transform-origin:172px 185px;animation:gp 1s ease-out backwards;tra
 def render(rows, others, stats, demo):
     n = len(rows)
     cx, cy, radius = 172, 185, 80
-    top = rows[0]["share"]
 
     def pt(i, f):
         a = -math.pi / 2 + 2 * math.pi * i / n
@@ -215,7 +214,7 @@ def render(rows, others, stats, demo):
     def poly(fracs):
         return " ".join("%.1f,%.1f" % pt(i, f) for i, f in enumerate(fracs))
 
-    scores = [math.sqrt(r["share"] / top) for r in rows]
+    scores = [math.sqrt(r["share"] / 100.0) for r in rows]
     o = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412" width="680" height="412" role="img" '
         'aria-label="Bahasa yang paling sering digunakan dan statistik GitHub">',
@@ -263,8 +262,8 @@ def render(rows, others, stats, demo):
     o.append(text(363, 38, "Bahasa utama", ACCENT, 14, weight=500))
     o.append('<g clip-path="url(#cl)">')
     x = 363.0
-    for r in rows + [{"share": others, "color": "#ffffff"}]:
-        w = 289 * r["share"] / 100
+    for r in rows + ([{"bar_share": others, "color": "#ffffff"}] if others > 0 else []):
+        w = 289 * r.get("bar_share", r["share"]) / 100
         o.append(f'<rect x="{x:.1f}" y="56" width="{w:.1f}" height="8" fill="{r["color"]}"/>')
         x += w
     o.append('</g><g class="rows">')
@@ -279,7 +278,7 @@ def render(rows, others, stats, demo):
         o.append(f'<rect x="363" y="{y + 10:.1f}" width="289" height="4" rx="2" fill="#1f1f26"/>')
         o.append(
             f'<rect class="bf" style="animation-delay:{k * 0.12:.2f}s" x="363" y="{y + 10:.1f}" '
-            f'width="{289 * r["share"] / top:.1f}" height="4" rx="2" fill="{r["color"]}"/>'
+            f'width="{289 * r["share"] / 100:.1f}" height="4" rx="2" fill="{r["color"]}"/>'
         )
         o.append("</g>")
     o.append("</g>")

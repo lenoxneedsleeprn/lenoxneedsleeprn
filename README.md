@@ -20,8 +20,8 @@ Saya **Lenox**, seorang **Front-End Developer** asal Indonesia yang fokus memban
 </div>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/lenoxneedsleeprn/lenoxneedsleeprn/main/assets/radar.svg">
-    <img src="assets/radar.svg" alt="Radar bahasa pemrograman dan statistik GitHub Lenox" width="100%">
+  <a href="https://raw.githubusercontent.com/lenoxneedsleeprn/lenoxneedsleeprn/main/assets/radar-stats.svg">
+    <img src="assets/radar-stats.svg" alt="Radar bahasa pemrograman dan statistik GitHub Lenox" width="100%">
   </a>
 </p>
 

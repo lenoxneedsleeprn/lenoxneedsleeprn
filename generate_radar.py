@@ -21,7 +21,7 @@ from pathlib import Path
 
 USER = os.environ.get("GH_USER") or os.environ.get("GITHUB_REPOSITORY_OWNER") or "lenoxneedsleeprn"
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-OUT = Path(os.environ.get("RADAR_OUT", "assets/radar.svg"))
+OUT = Path(os.environ.get("RADAR_OUT", "assets/radar-stats.svg"))
 
 TOP_N = 5                      # jumlah bahasa yang ditampilkan (3 s.d. 7)
 IGNORE_LANGS = set()           # contoh: {"Jupyter Notebook"}
